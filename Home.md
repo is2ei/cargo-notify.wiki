@@ -1,1 +1,2 @@
 - [The Cargo Book](https://doc.rust-lang.org/cargo/)
+- [wraithan/cargo-bump](https://github.com/wraithan/cargo-bump)
