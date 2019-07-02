@@ -2,3 +2,4 @@
 - [wraithan/cargo-bump](https://github.com/wraithan/cargo-bump)
 - [Development tools::Cargo plugins](https://crates.io/categories/development-tools::cargo-plugins)
 - [Publishing on crates.io](https://doc.rust-lang.org/cargo/reference/publishing.html)
+- [Third party cargo subcommands](https://github.com/rust-lang/cargo/wiki/Third-party-cargo-subcommands)
