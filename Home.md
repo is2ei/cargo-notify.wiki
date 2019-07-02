@@ -1,3 +1,4 @@
 - [The Cargo Book](https://doc.rust-lang.org/cargo/)
 - [wraithan/cargo-bump](https://github.com/wraithan/cargo-bump)
 - [Development tools::Cargo plugins](https://crates.io/categories/development-tools::cargo-plugins)
+- [Publishing on crates.io](https://doc.rust-lang.org/cargo/reference/publishing.html)
